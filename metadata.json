@@ -1,0 +1,6 @@
+{
+  "name": "Adnan Family Fighter",
+  "description": "Game pertarungan 2.5D Three.js bergaya 3D Ugly Doodle & Sketsa Tangan dengan aksen merah, 6 karakter petarung (termasuk 3D Chibi & Wiras), dan senjata rahasia unik.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
